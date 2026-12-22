@@ -17,6 +17,7 @@ import AlertForm from '../features/alert/components/AlertForm'
 import { getSession } from '../shared/utils/auth'
 import CommentSection from '../features/comment/components/CommentSection'
 import PriceHistoryChart from '../features/game/components/PriceHistoryChart'
+import PriceVerdictBadge from '../features/game/components/PriceVerdictBadge'
 import { useWishlistToggle } from '../features/wishlist/useWishlistToggle'
 
 const REFRESH_COOLDOWN_MS = 10 * 60 * 1000 // 10분
@@ -377,6 +378,7 @@ export default function GameDetailPage() {
                 </div>
 
                 <div className={`${cardClass} flex-1 min-h-0 flex flex-col p-4`}>
+                  <PriceVerdictBadge gameId={gameId} />
                   <div className="mb-2.5 text-sm text-[var(--color-text-secondary)] flex-shrink-0">가격 변동 (할인율)</div>
                   <div className="flex-1 min-h-0">
                     <PriceHistoryChart gameId={gameId} />
