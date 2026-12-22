@@ -346,6 +346,9 @@ export default function MainPage() {
             <div className={tabClass('my')} onClick={() => setTab('my')}>
               MY
             </div>
+            <div className={tabClass('discover')} onClick={() => navigate('/discover')}>
+              한글 게임 둘러보기
+            </div>
           </div>
         </div>
 

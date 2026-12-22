@@ -7,6 +7,7 @@ import NotificationsPage from './pages/NotificationsPage'
 import AuthCallbackPage from './pages/AuthCallbackPage'
 import DiscordAccountSetupPage from './pages/DiscordAccountSetupPage'
 import SearchResultPage from './pages/SearchResultPage'
+import DiscoverPage from './pages/DiscoverPage'
 import ThemeToggleButton from './shared/components/ThemeToggleButton'
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Route path="/auth/callback" element={<AuthCallbackPage />} />
         <Route path="/auth/account-setup" element={<DiscordAccountSetupPage />} />
         <Route path="/search" element={<SearchResultPage />} />
+        <Route path="/discover" element={<DiscoverPage />} />
         <Route path="/games/:gameId" element={<GameDetailPage />} />
         <Route path="/me" element={<MyPage />} />
         <Route path="/notifications" element={<NotificationsPage />} />
